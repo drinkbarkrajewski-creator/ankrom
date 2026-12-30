@@ -1,0 +1,6 @@
+{
+  "name": "PaszPlan",
+  "description": "System prognozowania tygodniowej produkcji mieszanek paszowych i zarządzania magazynem (Tabele 1–5) z synchronizacją Firebase oraz importem/eksportem Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
